@@ -24,6 +24,8 @@ Windows non permette agli installer di farlo in automatico:
 1. Apri **Start** e cerca **AppSys**
 2. Tasto destro → **Aggiungi alla barra delle applicazioni**
 
+> Fissala **dal menu Start**, non trascinando l'exe da Esplora file: solo così il tasto destro sull'icona mostra le voci *Analisi approfondita*, *Mostra in primo piano*, *Sempre in primo piano (sì/no)* ed *Esci da AppSys*.
+
 ## Aggiornare
 - Dal menu di AppSys: **Aggiornamenti → Controlla ora**. Se c'è una versione nuova, AppSys scarica l'installer dalla pagina [Releases](https://github.com/corbolma/AppSys/releases), controlla che lo SHA-256 sia quello pubblicato nelle note della release e lo avvia.
 - Con **Aggiornamenti → Controlla automaticamente** il controllo avviene una volta al giorno (spento di default): una notifica avvisa quando c'è una novità, e in cima al menu compare *Aggiorna ad AppSys X.Y.Z...*.

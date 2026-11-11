@@ -36,6 +36,16 @@ Dal menu **Aspetto**: tema automatico (segue Windows), scuro o chiaro; opacità 
 - **Doppio clic:** mostra/nasconde il widget
 - **Tasto destro:** stesso menu del widget
 
+## L'icona fissata sulla barra delle applicazioni
+Se hai fissato AppSys alla barra dal menu Start (vedi [[Installazione]]), il tasto destro sull'icona mostra, mentre AppSys è aperta:
+
+| Voce | Cosa fa |
+|---|---|
+| **Analisi approfondita** | apre l'analisi |
+| **Mostra in primo piano** | porta il widget sopra le finestre finché non clicchi altrove |
+| **Sempre in primo piano (sì/no)** | attiva o disattiva *Sempre in primo piano* |
+| **Esci da AppSys** | chiude AppSys |
+
 ## Avvisi
 Con **Monitoraggio → Avvisi quando qualcosa resta al limite** (acceso di default) AppSys mostra una notifica quando:
 

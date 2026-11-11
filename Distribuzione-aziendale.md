@@ -19,6 +19,7 @@ In modalità silenziosa:
 |---|---|
 | *(nessuno)* / `/front` | avvia, o porta in primo piano il widget se già aperta |
 | `/analysis` | apre l'analisi approfondita (nell'istanza aperta, se c'è) |
+| `/topmost` | attiva/disattiva *Sempre in primo piano* |
 | `/exit` | chiude l'istanza aperta |
 | `/report <file>` | analisi completa salvata su file, senza interfaccia; non disturba l'istanza aperta |
 

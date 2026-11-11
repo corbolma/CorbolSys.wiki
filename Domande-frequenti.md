@@ -13,6 +13,10 @@ Probabilmente è stato nascosto. Fai **doppio clic** sull'icona di AppSys vicino
 ### Non trovo l'icona vicino all'orologio
 Su Windows 11 le icone nuove finiscono sotto la freccia **^**. Trascinala sulla barra, oppure *Impostazioni → Personalizzazione → Barra delle applicazioni → Altre icone della barra delle applicazioni → AppSys*.
 
+### Il tasto destro sull'icona fissata non mostra le voci di AppSys
+- AppSys non è in esecuzione: le voci esistono solo mentre è aperta.
+- Oppure l'icona è stata fissata trascinando l'exe: toglila dalla barra e rifissala da **Start → AppSys → tasto destro → Aggiungi alla barra delle applicazioni**.
+
 ### La temperatura non compare
 AppSys legge le **zone termiche ACPI** che Windows espone senza permessi di amministratore. Molti PC fissi non le espongono, e allora la riga TEMP non c'è e l'analisi dice *"questo PC non espone la temperatura a Windows"*. Su alcuni portatili il valore è quello della scheda madre e non proprio del processore: va preso come indicazione.
 
