@@ -4,6 +4,7 @@
 Il widget resta **incollato al desktop**: sta sotto le finestre aperte, rimane visibile quando premi **Win+D** e non compare in Alt+Tab.
 
 - **Spostarlo:** trascinalo col mouse; la posizione viene ricordata.
+- **Clic su un disco** (C:, D:...): apre lo [spazio su disco](#spazio-su-disco) di quel disco.
 - **Doppio clic:** apre l'[[analisi approfondita|Analisi-approfondita]].
 - **Menu:** tasto destro sul widget.
 
@@ -67,11 +68,46 @@ Ogni minuto AppSys salva un riassunto: media e picco della CPU, RAM, GPU, attivi
 
 La cronologia resta sul PC. La usano l'analisi (carico delle ultime ore) e l'assistente AI, per rispondere a domande come *"perché stamattina il PC era lento?"*.
 
+## Spazio su disco
+Mostra cosa occupa spazio: cartelle e file ordinati per dimensione, con una barra che indica quanta parte occupano.
+
+- **Doppio clic** (o Invio) su una cartella per entrarci; **↑ Su**, il tasto Backspace o il tasto "indietro" del mouse per tornare indietro.
+- Il menu in alto cambia disco; **Apri in Esplora file** apre la cartella attuale.
+- **Tasto destro** su una voce: *Apri*, *Apri in Esplora file* (per i file, la mostra selezionata), *Copia percorso*.
+- I file più piccoli sono riassunti in una riga *(altri N file)*.
+- Il calcolo gira in background: le dimensioni compaiono man mano (un disco intero può richiedere qualche minuto). AppSys ricorda le cartelle già calcolate: entrarci è immediato. **Aggiorna** ricalcola la cartella attuale.
+
+La finestra non elimina nulla: per cancellare usa Esplora file (così i file finiscono nel Cestino). Non segue i collegamenti (junction, link simbolici) e non conta i file di OneDrive che sono solo nel cloud. Senza permessi di amministratore alcune cartelle di sistema non sono leggibili: le dimensioni sono allora minime, e la barra in basso lo dice.
+
+## Pulizia disco
+Elimina file che non servono o che Windows e i programmi ricreano da soli, **senza permessi di amministratore**:
+
+| Categoria | Cosa elimina | Spuntata di default |
+|---|---|---|
+| File temporanei dell'utente | file nella cartella temporanea non modificati da almeno 24 ore | sì |
+| Cache delle miniature | anteprime di Esplora file (quelle in uso restano) | sì |
+| Cache degli shader | DirectX, NVIDIA, AMD | sì |
+| File Internet temporanei | cache web di Windows e dei programmi | sì |
+| Segnalazioni errori di Windows | rapporti sui blocchi, inviati o in attesa | sì |
+| Dump dei programmi bloccati | copie di memoria dei programmi bloccati | sì |
+| Cache dei browser | Edge, Chrome, Firefox, Brave: solo la cache, **non password, cronologia, cookie o preferiti** | no |
+| Cestino | i file che hai eliminato: dopo non si recuperano | no |
+
+1. La finestra calcola quanto occupa ogni categoria; selezionandone una compare la descrizione.
+2. Spunta cosa eliminare e premi **Pulisci**: un riepilogo con il totale chiede conferma (con un avviso in più se c'è il Cestino o se un browser è aperto).
+3. Alla fine vedi lo spazio liberato e quanti file sono stati saltati perché in uso.
+
+Per i **file di sistema** (aggiornamenti di Windows, file di installazione...) il link *Pulizia file di sistema di Windows...* apre la Pulizia disco di Windows; *Sensore memoria* apre le impostazioni di Windows per la pulizia automatica.
+
+**Sicurezza:** AppSys cancella solo nella cartella temporanea dell'utente e in un elenco chiuso di cartelle di cache dentro `%LOCALAPPDATA%`, mai altrove, e non segue collegamenti (junction, link simbolici) che porterebbero fuori da queste cartelle.
+
 ## Il menu
 | Voce | Cosa fa |
 |---|---|
 | **Analisi approfondita...** | apre l'[[analisi|Analisi-approfondita]] |
 | **Assistente AI...** | imposta l'[[assistente|Assistente-AI]] |
+| **Spazio su disco...** | apre lo [spazio su disco](#spazio-su-disco) |
+| **Pulizia disco...** | apre la [pulizia disco](#pulizia-disco) |
 | **Gestione attività** | apre la Gestione attività di Windows |
 | **Copia stato attuale** | copia negli appunti CPU, RAM, GPU, dischi, temperatura, batteria e tempo di accensione |
 | **Mostra widget** | mostra o nasconde il widget |

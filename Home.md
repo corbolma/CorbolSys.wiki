@@ -11,6 +11,8 @@
 
 E in più:
 - **avvisi** quando CPU, memoria, temperatura, spazio su disco o batteria restano al limite, con il programma responsabile
+- **spazio su disco**: cartelle e file ordinati per dimensione, navigabili con un clic
+- **pulizia disco**: file temporanei, cache e Cestino, in sicurezza e senza permessi di amministratore
 - **cronologia** minuto per minuto, per capire *quando* il PC è stato lento e *per colpa di chi*
 - **analisi approfondita**: 17 controlli sulla salute del PC (dischi, schermate blu, errori hardware, programmi che si bloccano, batteria, aggiornamenti, antivirus, driver...) con punteggio, consigli e report per l'assistenza
 - **assistente AI** (opzionale): spiega l'analisi, risponde alle domande sul PC e può fare da sé controlli aggiuntivi, anche con un modello locale che non manda dati fuori dal PC

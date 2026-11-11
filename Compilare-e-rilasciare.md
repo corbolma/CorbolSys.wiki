@@ -9,6 +9,8 @@ Non serve Visual Studio né l'SDK .NET: si usa il compilatore C# di .NET Framewo
 | `SysMonitor.cs` | raccolta dei dati una volta al secondo (CPU, RAM, GPU, dischi, rete, temperatura, batteria, processi) e cronologia |
 | `Analysis.cs` | i 17 controlli dell'analisi, la conclusione e il report |
 | `AnalysisForm.cs` | la finestra dell'analisi e la conversazione con l'assistente |
+| `DiskSpaceForm.cs` | la finestra Spazio su disco (calcolo delle dimensioni in background) |
+| `CleanupForm.cs` | la Pulizia disco: categorie, misura, eliminazione con l'elenco delle cartelle consentite |
 | `SysTools.cs` | i controlli in sola lettura che l'assistente può chiedere |
 | `Ai.cs`, `AiLocal.cs`, `ClaudeCode.cs`, `AiSettingsForm.cs`, `Anon.cs` | assistente AI, ripreso da AppIP: servizi, assistente locale, impostazioni, anonimizzazione |
 | `Setup.cs` | l'installer, che contiene `AppSys.exe` come risorsa |
@@ -51,4 +53,6 @@ Nelle note scrivi la riga `SHA-256: <hash>` stampata da `build-installer.bat` (�
 | `/report <file>` | analisi completa salvata su file, senza interfaccia |
 | `/snapshot <file>` | immagine PNG del widget dopo qualche secondo, poi esce (niente tray, impostazioni non salvate) |
 | `/snapshot <file> analysis` | immagine della finestra di analisi a controlli finiti |
+| `/snapshot <file> space [cartella]` | immagine della finestra Spazio su disco a calcolo finito |
+| `/snapshot <file> cleanup` | immagine della Pulizia disco a misura finita (non elimina nulla) |
 | `/snapshot <file> ai` | come sopra, dopo *Spiega con l'AI* con l'assistente configurato; il testo della risposta va in `<file>.txt` |

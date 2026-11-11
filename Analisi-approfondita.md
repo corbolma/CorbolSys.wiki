@@ -6,6 +6,7 @@ Si apre dal menu (**Analisi approfondita...**), con un **doppio clic sul widget*
 - A sinistra l'elenco dei controlli con l'esito: 🟢 tutto bene, 🟠 attenzione, 🔴 problema, ⚪ informazione (o dato non disponibile).
 - **Selezionando un controllo** compaiono sotto i dettagli e cosa fare. Alla fine viene selezionato da solo il primo problema.
 - In basso la **conclusione** con il punteggio e i tre consigli più importanti.
+- **Spazio su disco...** e **Pulizia disco...** aprono le finestre per trovare cosa occupa spazio e liberarlo (vedi [[Guida utente|Guida-utente]]).
 - **Ripeti** rifà l'analisi; **Copia report** e **Salva report...** producono il testo completo per l'assistenza (con la conversazione dell'assistente AI, se c'è).
 - Con l'[[assistente AI|Assistente-AI]] attivo, a destra c'è il riquadro per *Spiega con l'AI* e le domande.
 
