@@ -16,7 +16,7 @@ E in più:
 - **assistente AI** (opzionale): spiega l'analisi, risponde alle domande sul PC e può fare da sé controlli aggiuntivi, anche con un modello locale che non manda dati fuori dal PC
 - controllo degli aggiornamenti da GitHub (opzionale)
 
-Interfaccia in **italiano e inglese**.
+Interfaccia in **italiano e inglese**; altre lingue si aggiungono con un file di testo.
 
 **[⬇ Scarica l'ultima versione](https://github.com/corbolma/AppSys/releases/latest)**
 
@@ -27,6 +27,7 @@ Interfaccia in **italiano e inglese**.
 - [[Assistente AI|Assistente-AI]]: servizi, privacy e controlli che l'assistente può fare
 - [[Domande frequenti|Domande-frequenti]]: SmartScreen, temperatura assente, dati dei dischi, consumo...
 - [[Distribuzione aziendale|Distribuzione-aziendale]]: installazione silenziosa, file, impostazioni e rete
+- [[Lingue e traduzioni|Lingue-e-traduzioni]]: cambiare lingua e aggiungere una traduzione
 - [[Compilare e rilasciare|Compilare-e-rilasciare]]: per chi vuole modificare il codice
 
 Hai trovato un problema o hai un'idea? [Apri una segnalazione](https://github.com/corbolma/AppSys/issues).

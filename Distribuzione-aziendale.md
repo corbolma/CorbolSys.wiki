@@ -70,4 +70,4 @@ Le chiavi API sono cifrate per l'utente e vanno inserite dall'interfaccia. Se ma
 Per gestire gli aggiornamenti centralmente lascia spento il controllo automatico (è il default) e distribuisci le nuove versioni con `/silent`.
 
 ## Lingua
-AppSys e l'installer seguono la lingua di Windows (italiano o inglese; le altre lingue usano l'inglese). Per imporre una lingua scrivi `lang=it` o `lang=en` in `%APPDATA%\AppSys\settings.txt` prima dell'installazione.
+AppSys e l'installer seguono la lingua di Windows (italiano, inglese o un'altra lingua inclusa; altrimenti inglese). Per imporre una lingua scrivi `lang=it` o `lang=en` in `%APPDATA%\AppSys\settings.txt` prima dell'installazione: la usano sia l'installer sia l'app. Vedi [[Lingue e traduzioni|Lingue-e-traduzioni]].

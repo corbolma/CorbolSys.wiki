@@ -14,6 +14,8 @@ Non serve Visual Studio né l'SDK .NET: si usa il compilatore C# di .NET Framewo
 | `Setup.cs` | l'installer, che contiene `AppSys.exe` come risorsa |
 | `Version.cs` | versione condivisa da app e installer |
 | `Lang.cs` | lingua dell'interfaccia (`L.T`, `L.F`), condiviso da app e installer |
+| `lang\*.txt` | traduzioni in altre lingue, incorporate automaticamente dalla build; vedi [[Lingue e traduzioni|Lingue-e-traduzioni]] |
+| `lang-check.ps1` | rigenera `lang\_template.txt` e controlla le traduzioni |
 | `make-icon.ps1` | genera `appsys.ico` e `icon-preview.png` |
 | `build.bat` | compila `AppSys.exe` |
 | `build-installer.bat` | compila app + installer in `dist\AppSys-Setup-X.Y.Z.exe` e ne stampa lo SHA-256 |
@@ -26,7 +28,7 @@ build-installer.bat
 ```
 Chiudi AppSys prima di compilare (`AppSys.exe /exit`), altrimenti l'exe è bloccato.
 
-Ogni testo visibile va scritto con `L.T("italiano", "english")` (o `L.F(...)` con segnaposto `{0}`). Le traduzioni in altre lingue funzionano come in AppIP: file `lang\<codice>.txt` con righe `English text = traduzione`, incorporati dalla build.
+Ogni testo visibile va scritto per esteso con `L.T("italiano", "english")` (o `L.F(...)` con segnaposto `{0}`); dopo aver aggiunto o cambiato testi, lancia `lang-check.ps1`. Vedi [[Lingue e traduzioni|Lingue-e-traduzioni]].
 
 ## Nuova versione
 ```bat
