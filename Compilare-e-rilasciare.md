@@ -1,0 +1,52 @@
+# Compilare e rilasciare
+
+Non serve Visual Studio né l'SDK .NET: si usa il compilatore C# di .NET Framework 4.x incluso in Windows (`csc.exe`). Il codice è quindi in **C# 5** (niente `$"..."`, `?.`, `=>` nei membri, `nameof`).
+
+## File
+| File | Contenuto |
+|---|---|
+| `AppSys.cs` | l'app: widget, tray, avvisi, menu, impostazioni, aggiornamenti |
+| `SysMonitor.cs` | raccolta dei dati una volta al secondo (CPU, RAM, GPU, dischi, rete, temperatura, batteria, processi) e cronologia |
+| `Analysis.cs` | i 17 controlli dell'analisi, la conclusione e il report |
+| `AnalysisForm.cs` | la finestra dell'analisi e la conversazione con l'assistente |
+| `SysTools.cs` | i controlli in sola lettura che l'assistente può chiedere |
+| `Ai.cs`, `AiLocal.cs`, `ClaudeCode.cs`, `AiSettingsForm.cs`, `Anon.cs` | assistente AI, ripreso da AppIP: servizi, assistente locale, impostazioni, anonimizzazione |
+| `Setup.cs` | l'installer, che contiene `AppSys.exe` come risorsa |
+| `Version.cs` | versione condivisa da app e installer |
+| `Lang.cs` | lingua dell'interfaccia (`L.T`, `L.F`), condiviso da app e installer |
+| `make-icon.ps1` | genera `appsys.ico` e `icon-preview.png` |
+| `build.bat` | compila `AppSys.exe` |
+| `build-installer.bat` | compila app + installer in `dist\AppSys-Setup-X.Y.Z.exe` e ne stampa lo SHA-256 |
+| `bump-version.ps1` | aggiorna la versione in `Version.cs` |
+
+## Compilare
+```bat
+build.bat
+build-installer.bat
+```
+Chiudi AppSys prima di compilare (`AppSys.exe /exit`), altrimenti l'exe è bloccato.
+
+Ogni testo visibile va scritto con `L.T("italiano", "english")` (o `L.F(...)` con segnaposto `{0}`). Le traduzioni in altre lingue funzionano come in AppIP: file `lang\<codice>.txt` con righe `English text = traduzione`, incorporati dalla build.
+
+## Nuova versione
+```bat
+build-installer.bat patch     :: 1.0.0 -> 1.0.1
+build-installer.bat minor     :: 1.0.1 -> 1.1.0
+build-installer.bat 2.0.0     :: versione esplicita
+```
+
+## Pubblicare una release
+```bat
+git commit -am "1.0.1: ..."
+git push
+gh release create v1.0.1 dist\AppSys-Setup-1.0.1.exe --title "AppSys 1.0.1" --notes-file note.md
+```
+Nelle note scrivi la riga `SHA-256: <hash>` stampata da `build-installer.bat` (è anche in `dist\AppSys-Setup-X.Y.Z.sha256.txt`): l'aggiornamento dall'app scarica l'installer solo dalle release del repository e lo avvia solo se l'hash coincide.
+
+## Comandi per lo sviluppo
+| Argomento | Effetto |
+|---|---|
+| `/report <file>` | analisi completa salvata su file, senza interfaccia |
+| `/snapshot <file>` | immagine PNG del widget dopo qualche secondo, poi esce (niente tray, impostazioni non salvate) |
+| `/snapshot <file> analysis` | immagine della finestra di analisi a controlli finiti |
+| `/snapshot <file> ai` | come sopra, dopo *Spiega con l'AI* con l'assistente configurato; il testo della risposta va in `<file>.txt` |
