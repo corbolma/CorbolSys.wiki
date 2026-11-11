@@ -60,7 +60,7 @@ Si possono preimpostare in `%APPDATA%\AppSys\settings.txt` (una riga `chiave=val
 Le chiavi API sono cifrate per l'utente e vanno inserite dall'interfaccia. Se mancano tutte le impostazioni `ai.*`, al primo avvio AppSys le importa da `%APPDATA%\AppIP\settings.txt`.
 
 ### Formato della cronologia
-`history.csv` ha una riga al minuto, separata da `;`: data e ora, CPU media, CPU massima, RAM %, GPU %, attività dischi %, temperatura massima, lettura e scrittura dischi (KB/s), download e upload (KB/s), processo con più CPU, processo con più memoria. `-1` = dato non disponibile.
+`history.csv` (UTF-8 con BOM, si apre direttamente in Excel) ha una riga di intestazione, nella lingua dell'interfaccia, e poi una riga al minuto, separata da `;`: data e ora, CPU media, CPU massima, RAM %, GPU %, attività dischi %, temperatura massima, lettura e scrittura dischi (KB/s), download e upload (KB/s), processo con più CPU, processo con più memoria. I valori sono numeri interi; `-1` = dato non disponibile. I file delle versioni 1.0.0 e 1.0.1, senza intestazione, vengono convertiti al primo avvio.
 
 ## Rete
 - **Monitoraggio, avvisi, cronologia e analisi: nessuna connessione.** I dati vengono da API e contatori di Windows, WMI e registro eventi.
