@@ -42,7 +42,7 @@ Regole:
 - i testi del widget devono restare brevi (es. `DISK` e `NET` sono etichette di riga);
 - i nomi tecnici (CPU, RAM, GPU, SSD, NVMe, WHEA) di solito restano uguali.
 
-Il modello contiene circa 360 frasi: menu, widget, avvisi, i 17 controlli dell'analisi con i loro consigli, la finestra dell'assistente AI e l'installer. Si può tradurre a più riprese: le frasi mancanti restano in inglese.
+Il modello contiene circa 430 frasi: menu, widget, avvisi, i 17 controlli dell'analisi con i loro consigli, la finestra dell'assistente AI, *Spazio su disco*, *Pulizia disco* e l'installer. Si può tradurre a più riprese: le frasi mancanti restano in inglese.
 
 ## Mantenere aggiornate le traduzioni
 Quando nel codice si aggiungono o cambiano testi, `lang-check.ps1`:

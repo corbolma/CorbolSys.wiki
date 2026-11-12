@@ -97,7 +97,7 @@ Elimina file che non servono o che Windows e i programmi ricreano da soli, **sen
 2. Spunta cosa eliminare e premi **Pulisci**: un riepilogo con il totale chiede conferma (con un avviso in più se c'è il Cestino o se un browser è aperto).
 3. Alla fine vedi lo spazio liberato e quanti file sono stati saltati perché in uso.
 
-Per i **file di sistema** (aggiornamenti di Windows, file di installazione...) il link *Pulizia file di sistema di Windows...* apre la Pulizia disco di Windows; *Sensore memoria* apre le impostazioni di Windows per la pulizia automatica.
+Per i **file di sistema** (aggiornamenti di Windows, file di installazione...) il pulsante *Pulizia file di sistema di Windows...* apre la Pulizia disco di Windows; *Sensore memoria* apre le impostazioni di Windows per la pulizia automatica; *Spazio su disco...* apre la finestra descritta sopra, per trovare le cartelle più grandi.
 
 **Sicurezza:** AppSys cancella solo nella cartella temporanea dell'utente e in un elenco chiuso di cartelle di cache dentro `%LOCALAPPDATA%`, mai altrove, e non segue collegamenti (junction, link simbolici) che porterebbero fuori da queste cartelle.
 
