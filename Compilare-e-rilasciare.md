@@ -5,22 +5,23 @@ Non serve Visual Studio né l'SDK .NET: si usa il compilatore C# di .NET Framewo
 ## File
 | File | Contenuto |
 |---|---|
-| `AppSys.cs` | l'app: widget, tray, avvisi, menu, impostazioni, aggiornamenti |
+| `CorbolSys.cs` | l'app: widget, tray, avvisi, menu, impostazioni, aggiornamenti |
 | `SysMonitor.cs` | raccolta dei dati una volta al secondo (CPU, RAM, GPU, dischi, rete, temperatura, batteria, processi) e cronologia |
 | `Analysis.cs` | i 17 controlli dell'analisi, la conclusione e il report |
 | `AnalysisForm.cs` | la finestra dell'analisi e la conversazione con l'assistente |
 | `DiskSpaceForm.cs` | la finestra Spazio su disco (calcolo delle dimensioni in background) |
 | `CleanupForm.cs` | la Pulizia disco: categorie, misura, eliminazione con l'elenco delle cartelle consentite |
 | `SysTools.cs` | i controlli in sola lettura che l'assistente può chiedere |
-| `Ai.cs`, `AiLocal.cs`, `ClaudeCode.cs`, `AiSettingsForm.cs`, `Anon.cs` | assistente AI, ripreso da AppIP: servizi, assistente locale, impostazioni, anonimizzazione |
-| `Setup.cs` | l'installer, che contiene `AppSys.exe` come risorsa |
+| `Ai.cs`, `AiLocal.cs`, `ClaudeCode.cs`, `AiSettingsForm.cs`, `Anon.cs` | assistente AI, ripreso da CorbolIp: servizi, assistente locale, impostazioni, anonimizzazione |
+| `Setup.cs` | l'installer, che contiene `CorbolSys.exe` come risorsa |
 | `Version.cs` | versione condivisa da app e installer |
+| `OldApp.cs` | passaggio dal nome precedente (AppSys): sposta i dati e toglie la vecchia installazione |
 | `Lang.cs` | lingua dell'interfaccia (`L.T`, `L.F`), condiviso da app e installer |
 | `lang\*.txt` | traduzioni in altre lingue, incorporate automaticamente dalla build; vedi [[Lingue e traduzioni|Lingue-e-traduzioni]] |
 | `lang-check.ps1` | rigenera `lang\_template.txt` e controlla le traduzioni |
-| `make-icon.ps1` | genera `appsys.ico` e `icon-preview.png` |
-| `build.bat` | compila `AppSys.exe` |
-| `build-installer.bat` | compila app + installer in `dist\AppSys-Setup-X.Y.Z.exe` e ne stampa lo SHA-256 |
+| `make-icon.ps1` | genera `corbolsys.ico` e `icon-preview.png` |
+| `build.bat` | compila `CorbolSys.exe` |
+| `build-installer.bat` | compila app + installer in `dist\CorbolSys-Setup-X.Y.Z.exe` e ne stampa lo SHA-256 |
 | `bump-version.ps1` | aggiorna la versione in `Version.cs` |
 
 ## Compilare
@@ -28,7 +29,7 @@ Non serve Visual Studio né l'SDK .NET: si usa il compilatore C# di .NET Framewo
 build.bat
 build-installer.bat
 ```
-Chiudi AppSys prima di compilare (`AppSys.exe /exit`), altrimenti l'exe è bloccato.
+Chiudi CorbolSys prima di compilare (`CorbolSys.exe /exit`), altrimenti l'exe è bloccato.
 
 Ogni testo visibile va scritto per esteso con `L.T("italiano", "english")` (o `L.F(...)` con segnaposto `{0}`); dopo aver aggiunto o cambiato testi, lancia `lang-check.ps1`. Vedi [[Lingue e traduzioni|Lingue-e-traduzioni]].
 
@@ -43,9 +44,9 @@ build-installer.bat 2.0.0     :: versione esplicita
 ```bat
 git commit -am "1.0.1: ..."
 git push
-gh release create v1.0.1 dist\AppSys-Setup-1.0.1.exe --title "AppSys 1.0.1" --notes-file note.md
+gh release create v1.0.1 dist\CorbolSys-Setup-1.0.1.exe --title "CorbolSys 1.0.1" --notes-file note.md
 ```
-Nelle note scrivi la riga `SHA-256: <hash>` stampata da `build-installer.bat` (è anche in `dist\AppSys-Setup-X.Y.Z.sha256.txt`): l'aggiornamento dall'app scarica l'installer solo dalle release del repository e lo avvia solo se l'hash coincide.
+Nelle note scrivi la riga `SHA-256: <hash>` stampata da `build-installer.bat` (è anche in `dist\CorbolSys-Setup-X.Y.Z.sha256.txt`): l'aggiornamento dall'app scarica l'installer solo dalle release del repository e lo avvia solo se l'hash coincide.
 
 ## Comandi per lo sviluppo
 | Argomento | Effetto |

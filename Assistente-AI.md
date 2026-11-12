@@ -1,11 +1,11 @@
 # Assistente AI
 
-L'assistente è **facoltativo** e **spento di default**. Si imposta da **Assistente AI...** nel menu: è la stessa finestra di AppIP. Se AppIP ha già l'assistente configurato, AppSys ne riprende le impostazioni al primo avvio.
+L'assistente è **facoltativo** e **spento di default**. Si imposta da **Assistente AI...** nel menu: è la stessa finestra di CorbolIp. Se CorbolIp ha già l'assistente configurato, CorbolSys ne riprende le impostazioni al primo avvio.
 
 ## Servizi
 | Servizio | Cosa serve | Dove vanno i dati |
 |---|---|---|
-| **Assistente locale** (predefinito) | niente chiave: si scarica una volta Qwen3.5 2B o 4B (1,2 o 2,6 GB secondo la RAM) e llama.cpp. Se AppIP o AppPad li hanno già scaricati, si usano quelli | **restano sul PC** |
+| **Assistente locale** (predefinito) | niente chiave: si scarica una volta Qwen3.5 2B o 4B (1,2 o 2,6 GB secondo la RAM) e llama.cpp. Se CorbolIp o CorbolPad li hanno già scaricati, si usano quelli | **restano sul PC** |
 | **Claude** | una chiave API da [console.anthropic.com](https://console.anthropic.com/settings/keys) | API di Anthropic |
 | **Claude Code** | Claude Code installato e il login con il tuo abbonamento Claude (solo uso personale) | Anthropic, tramite Claude Code avviato senza strumenti |
 | **Compatibile OpenAI** | indirizzo, chiave e modello (OpenAI, OpenRouter, Ollama, LM Studio...) | il servizio indicato; Ollama e LM Studio sul PC non mandano nulla fuori |
@@ -34,7 +34,7 @@ Con **Claude** e i servizi **compatibili OpenAI** l'assistente può fare da sé 
 | `top_processes` | processi ordinati per CPU, memoria o lettura/scrittura |
 | `process_details` | percorso, produttore, descrizione, versione e ora di avvio dei processi con un certo nome |
 | `event_log` | voci recenti del registro System o Application, per gravità ed eventualmente per origine |
-| `resource_history` | cronologia delle risorse registrata da AppSys (fino a 24 ore, o 7 giorni con la cronologia su file) |
+| `resource_history` | cronologia delle risorse registrata da CorbolSys (fino a 24 ore, o 7 giorni con la cronologia su file) |
 | `largest_folders` | dimensione delle sottocartelle di una cartella locale (massimo 20 secondi) |
 | `stopped_services` | servizi automatici di Windows non in esecuzione |
 | `installed_programs` | programmi installati, anche solo quelli degli ultimi N giorni |

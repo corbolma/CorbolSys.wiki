@@ -1,6 +1,10 @@
-# AppSys
+**Italiano** · [English](English)
 
-**AppSys** è un monitor del sistema per Windows 10/11, in stile *conky*: un widget sul desktop e un'icona vicino all'orologio. È il fratello di [AppIP](https://github.com/corbolma/AppIP): stessa struttura, stesso assistente AI. Mostra a colpo d'occhio:
+# CorbolSys
+
+> **Prima si chiamava AppSys** (fino alla versione 1.0.6). Chi ha AppSys installata riceve CorbolSys con il normale aggiornamento, con impostazioni, cronologia e assistente AI: vedi [[Passaggio da AppSys a CorbolSys|Installazione#passaggio-da-appsys-a-corbolsys]].
+
+**CorbolSys** è un monitor del sistema per Windows 10/11, in stile *conky*: un widget sul desktop e un'icona vicino all'orologio. È il fratello di [CorbolIp](https://github.com/corbolma/CorbolIp): stessa struttura, stesso assistente AI. Mostra a colpo d'occhio:
 
 - uso di **CPU**, **RAM** e **GPU**, con grafico degli ultimi 60 secondi
 - **dischi**: lettura/scrittura, attività e spazio libero di ogni volume
@@ -20,7 +24,7 @@ E in più:
 
 Interfaccia in **italiano e inglese**; altre lingue si aggiungono con un file di testo.
 
-**[⬇ Scarica l'ultima versione](https://github.com/corbolma/AppSys/releases/latest)**
+**[⬇ Scarica l'ultima versione](https://github.com/corbolma/CorbolSys/releases/latest)**
 
 ## Pagine
 - [[Installazione]]: come installare, aggiornare e disinstallare
@@ -32,4 +36,4 @@ Interfaccia in **italiano e inglese**; altre lingue si aggiungono con un file di
 - [[Lingue e traduzioni|Lingue-e-traduzioni]]: cambiare lingua e aggiungere una traduzione
 - [[Compilare e rilasciare|Compilare-e-rilasciare]]: per chi vuole modificare il codice
 
-Hai trovato un problema o hai un'idea? [Apri una segnalazione](https://github.com/corbolma/AppSys/issues).
+Hai trovato un problema o hai un'idea? [Apri una segnalazione](https://github.com/corbolma/CorbolSys/issues).

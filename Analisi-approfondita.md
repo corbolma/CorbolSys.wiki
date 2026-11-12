@@ -10,7 +10,7 @@ Si apre dal menu (**Analisi approfondita...**), con un **doppio clic sul widget*
 - **Ripeti** rifà l'analisi; **Copia report** e **Salva report...** producono il testo completo per l'assistenza (con la conversazione dell'assistente AI, se c'è).
 - Con l'[[assistente AI|Assistente-AI]] attivo, a destra c'è il riquadro per *Spiega con l'AI* e le domande.
 
-> Il carico di CPU e memoria si basa su quanto AppSys ha osservato. Appena avviata vede solo l'ultimo minuto; lasciandola accesa l'analisi considera anche l'ultima ora e le ultime 24 ore.
+> Il carico di CPU e memoria si basa su quanto CorbolSys ha osservato. Appena avviata vede solo l'ultimo minuto; lasciandola accesa l'analisi considera anche l'ultima ora e le ultime 24 ore.
 
 ## I controlli e le soglie
 | Controllo | Cosa guarda | 🟠 Attenzione | 🔴 Problema |
@@ -42,6 +42,6 @@ Si parte da **100**: ogni problema 🔴 toglie 18 punti, ogni attenzione 🟠 ne
 ## Report senza interfaccia
 Per l'assistenza o per uno script:
 ```bat
-"%LOCALAPPDATA%\Programs\AppSys\AppSys.exe" /report C:\percorso\report.txt
+"%LOCALAPPDATA%\Programs\CorbolSys\CorbolSys.exe" /report C:\percorso\report.txt
 ```
-Raccoglie i dati per qualche secondo, esegue l'analisi completa e salva il report (UTF-8), senza aprire finestre e senza disturbare AppSys se è già aperta.
+Raccoglie i dati per qualche secondo, esegue l'analisi completa e salva il report (UTF-8), senza aprire finestre e senza disturbare CorbolSys se è già aperta.

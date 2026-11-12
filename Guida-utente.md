@@ -38,17 +38,17 @@ Dal menu **Aspetto**: tema automatico (segue Windows), scuro o chiaro; opacità 
 - **Tasto destro:** stesso menu del widget
 
 ## L'icona fissata sulla barra delle applicazioni
-Se hai fissato AppSys alla barra dal menu Start (vedi [[Installazione]]), il tasto destro sull'icona mostra, mentre AppSys è aperta:
+Se hai fissato CorbolSys alla barra dal menu Start (vedi [[Installazione]]), il tasto destro sull'icona mostra, mentre CorbolSys è aperta:
 
 | Voce | Cosa fa |
 |---|---|
 | **Analisi approfondita** | apre l'analisi |
 | **Mostra in primo piano** | porta il widget sopra le finestre finché non clicchi altrove |
 | **Sempre in primo piano (sì/no)** | attiva o disattiva *Sempre in primo piano* |
-| **Esci da AppSys** | chiude AppSys |
+| **Esci da CorbolSys** | chiude CorbolSys |
 
 ## Avvisi
-Con **Monitoraggio → Avvisi quando qualcosa resta al limite** (acceso di default) AppSys mostra una notifica quando:
+Con **Monitoraggio → Avvisi quando qualcosa resta al limite** (acceso di default) CorbolSys mostra una notifica quando:
 
 | Avviso | Quando |
 |---|---|
@@ -61,10 +61,10 @@ Con **Monitoraggio → Avvisi quando qualcosa resta al limite** (acceso di defau
 Ogni avviso si ripete al massimo ogni 30 minuti. **Clic sulla notifica** apre l'analisi approfondita.
 
 ## Cronologia
-Ogni minuto AppSys salva un riassunto: media e picco della CPU, RAM, GPU, attività dei dischi, temperatura massima, rete, il processo che ha usato più CPU e quello con più memoria.
+Ogni minuto CorbolSys salva un riassunto: media e picco della CPU, RAM, GPU, attività dei dischi, temperatura massima, rete, il processo che ha usato più CPU e quello con più memoria.
 
-- Le ultime **24 ore** restano in memoria finché AppSys è aperta.
-- Con **Monitoraggio → Registra la cronologia** (acceso di default) i riassunti vanno anche nel file `%APPDATA%\AppSys\history.csv`, che tiene gli ultimi **7 giorni**. *Apri la cronologia* lo apre nel Blocco note.
+- Le ultime **24 ore** restano in memoria finché CorbolSys è aperta.
+- Con **Monitoraggio → Registra la cronologia** (acceso di default) i riassunti vanno anche nel file `%APPDATA%\CorbolSys\history.csv`, che tiene gli ultimi **7 giorni**. *Apri la cronologia* lo apre nel Blocco note.
 
 La cronologia resta sul PC. La usano l'analisi (carico delle ultime ore) e l'assistente AI, per rispondere a domande come *"perché stamattina il PC era lento?"*.
 
@@ -75,7 +75,7 @@ Mostra cosa occupa spazio: cartelle e file ordinati per dimensione, con una barr
 - Il menu in alto cambia disco; **Apri in Esplora file** apre la cartella attuale.
 - **Tasto destro** su una voce: *Apri*, *Apri in Esplora file* (per i file, la mostra selezionata), *Copia percorso*.
 - I file più piccoli sono riassunti in una riga *(altri N file)*.
-- Il calcolo gira in background: le dimensioni compaiono man mano (un disco intero può richiedere qualche minuto). AppSys ricorda le cartelle già calcolate: entrarci è immediato. **Aggiorna** ricalcola la cartella attuale.
+- Il calcolo gira in background: le dimensioni compaiono man mano (un disco intero può richiedere qualche minuto). CorbolSys ricorda le cartelle già calcolate: entrarci è immediato. **Aggiorna** ricalcola la cartella attuale.
 
 La finestra non elimina nulla: per cancellare usa Esplora file (così i file finiscono nel Cestino). Non segue i collegamenti (junction, link simbolici) e non conta i file di OneDrive che sono solo nel cloud. Senza permessi di amministratore alcune cartelle di sistema non sono leggibili: le dimensioni sono allora minime, e la barra in basso lo dice.
 
@@ -99,7 +99,7 @@ Elimina file che non servono o che Windows e i programmi ricreano da soli, **sen
 
 Per i **file di sistema** (aggiornamenti di Windows, file di installazione...) il pulsante *Pulizia file di sistema di Windows...* apre la Pulizia disco di Windows; *Sensore memoria* apre le impostazioni di Windows per la pulizia automatica; *Spazio su disco...* apre la finestra descritta sopra, per trovare le cartelle più grandi.
 
-**Sicurezza:** AppSys cancella solo nella cartella temporanea dell'utente e in un elenco chiuso di cartelle di cache dentro `%LOCALAPPDATA%`, mai altrove, e non segue collegamenti (junction, link simbolici) che porterebbero fuori da queste cartelle.
+**Sicurezza:** CorbolSys cancella solo nella cartella temporanea dell'utente e in un elenco chiuso di cartelle di cache dentro `%LOCALAPPDATA%`, mai altrove, e non segue collegamenti (junction, link simbolici) che porterebbero fuori da queste cartelle.
 
 ## Il menu
 | Voce | Cosa fa |
@@ -117,4 +117,4 @@ Per i **file di sistema** (aggiornamenti di Windows, file di installazione...) i
 | **Sempre in primo piano** | il widget resta sopra le finestre invece che sul desktop |
 | **Avvia con Windows** | avvio automatico all'accesso |
 | **Aggiornamenti** | *Controlla ora* e *Controlla automaticamente (una volta al giorno)* |
-| **Informazioni su AppSys**, **Esci** | |
+| **Informazioni su CorbolSys**, **Esci** | |

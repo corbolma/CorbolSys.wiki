@@ -1,18 +1,19 @@
 # Distribuzione aziendale
 
-AppSys si installa **per utente**, senza permessi di amministratore. Va quindi eseguita nel contesto dell'utente (script di logon, Intune "User context", ecc.), non come SYSTEM.
+CorbolSys si installa **per utente**, senza permessi di amministratore. Va quindi eseguita nel contesto dell'utente (script di logon, Intune "User context", ecc.), non come SYSTEM.
 
 ## Comandi
 | Operazione | Comando | Exit code |
 |---|---|---|
-| Installazione / aggiornamento silenzioso | `AppSys-Setup-X.Y.Z.exe /silent` | 0 = ok, 3 = saltata (installata una versione più recente), 2 = errore |
-| Forzare un downgrade | `AppSys-Setup-X.Y.Z.exe /silent /force` | 0 = ok |
-| Disinstallazione silenziosa | `"%LOCALAPPDATA%\Programs\AppSys\Uninstall.exe" /uninstall /silent` | 0 = ok |
+| Installazione / aggiornamento silenzioso | `CorbolSys-Setup-X.Y.Z.exe /silent` | 0 = ok, 3 = saltata (installata una versione più recente), 2 = errore |
+| Forzare un downgrade | `CorbolSys-Setup-X.Y.Z.exe /silent /force` | 0 = ok |
+| Disinstallazione silenziosa | `"%LOCALAPPDATA%\Programs\CorbolSys\Uninstall.exe" /uninstall /silent` | 0 = ok |
 
 In modalità silenziosa:
 - l'avvio con Windows viene attivato alla prima installazione e mantenuto com'è negli aggiornamenti;
-- AppSys viene avviata al termine;
-- non viene creato il collegamento sul desktop.
+- CorbolSys viene avviata al termine;
+- il collegamento sul desktop non viene creato, ma negli aggiornamenti resta se c'era già;
+- se è installata **AppSys** (il nome precedente, fino alla 1.0.6) viene sostituita da CorbolSys, mantenendo dati e scelte: vedi [[Installazione|Installazione#passaggio-da-appsys-a-corbolsys]].
 
 ## Comandi dell'app
 | Argomento | Effetto |
@@ -25,23 +26,23 @@ In modalità silenziosa:
 
 Esempio per raccogliere il report di un utente con uno script:
 ```powershell
-$out = "$env:TEMP\AppSys-$env:COMPUTERNAME.txt"
-Start-Process "$env:LOCALAPPDATA\Programs\AppSys\AppSys.exe" -ArgumentList "/report", "`"$out`"" -Wait
+$out = "$env:TEMP\CorbolSys-$env:COMPUTERNAME.txt"
+Start-Process "$env:LOCALAPPDATA\Programs\CorbolSys\CorbolSys.exe" -ArgumentList "/report", "`"$out`"" -Wait
 ```
 
 ## Cosa viene scritto
 | Elemento | Percorso |
 |---|---|
-| Programma | `%LOCALAPPDATA%\Programs\AppSys\AppSys.exe`, `Uninstall.exe` |
-| Menu Start | `%APPDATA%\Microsoft\Windows\Start Menu\Programs\AppSys.lnk` (AppUserModelID `AppSys.Widget`) |
-| Avvio automatico | `HKCU\Software\Microsoft\Windows\CurrentVersion\Run\AppSys` |
-| App installate | `HKCU\Software\Microsoft\Windows\CurrentVersion\Uninstall\AppSys` |
-| Impostazioni | `%APPDATA%\AppSys\settings.txt` |
-| Cronologia | `%APPDATA%\AppSys\history.csv` (ultimi 7 giorni) |
-| Assistente locale | `%LOCALAPPDATA%\AppSys\ai` (solo se scaricato da AppSys; riusa `%LOCALAPPDATA%\AppIP\ai` e `%LOCALAPPDATA%\AppPad\ai`) |
+| Programma | `%LOCALAPPDATA%\Programs\CorbolSys\CorbolSys.exe`, `Uninstall.exe` |
+| Menu Start | `%APPDATA%\Microsoft\Windows\Start Menu\Programs\CorbolSys.lnk` (AppUserModelID `AppSys.Widget`, rimasto dal nome precedente) |
+| Avvio automatico | `HKCU\Software\Microsoft\Windows\CurrentVersion\Run\CorbolSys` |
+| App installate | `HKCU\Software\Microsoft\Windows\CurrentVersion\Uninstall\CorbolSys` |
+| Impostazioni | `%APPDATA%\CorbolSys\settings.txt` |
+| Cronologia | `%APPDATA%\CorbolSys\history.csv` (ultimi 7 giorni) |
+| Assistente locale | `%LOCALAPPDATA%\CorbolSys\ai` (solo se scaricato da CorbolSys; riusa `%LOCALAPPDATA%\CorbolIp\ai` e `%LOCALAPPDATA%\CorbolPad\ai`) |
 
 ## Impostazioni
-Si possono preimpostare in `%APPDATA%\AppSys\settings.txt` (una riga `chiave=valore`, `1` acceso, `0` spento):
+Si possono preimpostare in `%APPDATA%\CorbolSys\settings.txt` (una riga `chiave=valore`, `1` acceso, `0` spento):
 
 | Chiave | Significato | Default |
 |---|---|---|
@@ -58,7 +59,7 @@ Si possono preimpostare in `%APPDATA%\AppSys\settings.txt` (una riga `chiave=val
 | `ai.local.model`, `ai.local.variant` | `qwen3.5-2b`, `qwen3.5-4b`; `auto` (GPU con riserva sul processore), `cpu`, `vulkan` | secondo la RAM, `auto` |
 | `ai.openai.url`, `ai.openai.model` | servizio compatibile OpenAI | |
 
-Le chiavi API sono cifrate per l'utente e vanno inserite dall'interfaccia. Se mancano tutte le impostazioni `ai.*`, al primo avvio AppSys le importa da `%APPDATA%\AppIP\settings.txt`.
+Le chiavi API sono cifrate per l'utente e vanno inserite dall'interfaccia. Se mancano tutte le impostazioni `ai.*`, al primo avvio CorbolSys le importa da `%APPDATA%\CorbolIp\settings.txt`.
 
 ### Formato della cronologia
 `history.csv` (UTF-8 con BOM, si apre direttamente in Excel) ha una riga di intestazione, nella lingua dell'interfaccia, e poi una riga al minuto, separata da `;`: data e ora, CPU media, CPU massima, RAM %, GPU %, attività dischi %, temperatura massima, lettura e scrittura dischi (KB/s), download e upload (KB/s), processo con più CPU, processo con più memoria. I valori sono numeri interi; `-1` = dato non disponibile. I file delle versioni 1.0.0 e 1.0.1, senza intestazione, vengono convertiti al primo avvio.
@@ -71,4 +72,4 @@ Le chiavi API sono cifrate per l'utente e vanno inserite dall'interfaccia. Se ma
 Per gestire gli aggiornamenti centralmente lascia spento il controllo automatico (è il default) e distribuisci le nuove versioni con `/silent`.
 
 ## Lingua
-AppSys e l'installer seguono la lingua di Windows (italiano, inglese o un'altra lingua inclusa; altrimenti inglese). Per imporre una lingua scrivi `lang=it` o `lang=en` in `%APPDATA%\AppSys\settings.txt` prima dell'installazione: la usano sia l'installer sia l'app. Vedi [[Lingue e traduzioni|Lingue-e-traduzioni]].
+CorbolSys e l'installer seguono la lingua di Windows (italiano, inglese o un'altra lingua inclusa; altrimenti inglese). Per imporre una lingua scrivi `lang=it` o `lang=en` in `%APPDATA%\CorbolSys\settings.txt` prima dell'installazione: la usano sia l'installer sia l'app. Vedi [[Lingue e traduzioni|Lingue-e-traduzioni]].
