@@ -117,4 +117,11 @@ For **system files** (Windows updates, installation files...) the *Windows syste
 | **Always on top** | the widget stays above the windows instead of on the desktop |
 | **Start with Windows** | starts automatically when you sign in |
 | **Updates** | *Check now* and *Check automatically (once a day)* |
+| **Help** | opens this guide (in Italian when the app is in Italian, otherwise in English) |
+| **Welcome tour...** | reopens the first-start tour (see below) |
 | **About CorbolSys**, **Exit** | |
+
+### Welcome tour and help
+*From version 1.2.0.* On first start a 4-page tour appears: the widget, the right-click menu, *Is the PC slow?* (in-depth analysis) and *Disk full?* (disk space, cleanup and alerts). Move with **Next** / **Back** or the arrow keys, **Skip** or Esc closes it; it appears only once and can be reopened from **Welcome tour...** in the menu.
+
+In the In-depth analysis, Disk space, Disk cleanup and AI assistant windows the **?** button (or the **F1** key) opens the page of this guide about that window.

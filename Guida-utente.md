@@ -117,4 +117,11 @@ Per i **file di sistema** (aggiornamenti di Windows, file di installazione...) i
 | **Sempre in primo piano** | il widget resta sopra le finestre invece che sul desktop |
 | **Avvia con Windows** | avvio automatico all'accesso |
 | **Aggiornamenti** | *Controlla ora* e *Controlla automaticamente (una volta al giorno)* |
+| **Guida** | apre questa guida (in italiano, oppure in inglese con le altre lingue) |
+| **Benvenuto...** | riapre la presentazione del primo avvio (vedi sotto) |
 | **Informazioni su CorbolSys**, **Esci** | |
+
+### Presentazione e guida
+*Dalla versione 1.2.0.* Al primo avvio compare una presentazione in 4 schede: il widget, il menu col tasto destro, *Il PC è lento?* (l'analisi approfondita) e *Disco pieno?* (spazio su disco, pulizia e avvisi). Si scorre con **Avanti** / **Indietro** o con le frecce, **Salta** o Esc la chiudono; compare una volta sola e si riapre da **Benvenuto...** nel menu.
+
+Nelle finestre Analisi approfondita, Spazio su disco, Pulizia disco e Assistente AI il pulsante **?** (o il tasto **F1**) apre la pagina di questa guida che parla di quella finestra.
