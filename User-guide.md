@@ -101,6 +101,26 @@ For **system files** (Windows updates, installation files...) the *Windows syste
 
 **Safety:** CorbolSys only deletes in the user's temporary folder and in a closed list of cache folders inside `%LOCALAPPDATA%`, never anywhere else, and does not follow links (junctions, symbolic links) that would lead outside these folders.
 
+## Open ports
+*From version 1.3.0.* **Open ports...** in the menu (or a double-click on the *Open ports* check of the [[in-depth analysis|In-depth-analysis]]) shows the ports on which the PC accepts connections. It is not an antivirus: it shows **what the PC exposes to the network**, for example Remote Desktop turned on without knowing it or a test database open to the whole network.
+
+| Column | What it says |
+|---|---|
+| **Port** | protocol (TCP or UDP) and number |
+| **Program** | the program that opens it and, for Windows services, the service name |
+| **Reachable** | *from this PC only* (harmless), *from the network of* a given address, *from all networks* |
+| **Firewall** | whether the Windows firewall lets connections in from outside (reading of the rules, approximate) |
+| **Assessment** | *normal*, *good to know*, *to check* or *suspicious*, with the reason |
+
+What triggers the assessment:
+- **suspicious**: program without a digital signature, in a user folder (Downloads, AppData, Temp...), that accepts connections from the network; ports typical of hidden remote-control programs (4444, 31337, 6667...);
+- **to check**: remote-control programs (AnyDesk, TeamViewer, RustDesk, RMM agents...), Remote Desktop (3389), VNC, FTP and Telnet, development servers and databases open to the whole network, unsigned programs;
+- **good to know**: file and printer sharing, SSH server, programs that cannot be identified without administrator rights.
+
+If the firewall blocks the port, the assessment drops one level. Selecting a port shows path, signature and reason; **Open program folder** shows it in File Explorer, **Copy list** copies everything. By default only ports reachable from the network are shown; the box at the top also shows local-only ones. Temporary UDP ports (49152 and up) of client programs are not counted.
+
+All read-only, without administrator rights and **without network traffic**: program signatures are verified without online checks. It only looks from the PC: it does not see, for example, ports that the router forwards to the PC.
+
 ## The menu
 | Item | What it does |
 |---|---|
@@ -108,6 +128,7 @@ For **system files** (Windows updates, installation files...) the *Windows syste
 | **AI assistant...** | sets up the [[assistant|AI-assistant]] |
 | **Disk space...** | opens [disk space](#disk-space) |
 | **Disk cleanup...** | opens [disk cleanup](#disk-cleanup) |
+| **Open ports...** | opens the list of [open ports](#open-ports) |
 | **Task Manager** | opens the Windows Task Manager |
 | **Copy current status** | copies CPU, RAM, GPU, disks, temperature, battery and uptime to the clipboard |
 | **Show widget** | shows or hides the widget |

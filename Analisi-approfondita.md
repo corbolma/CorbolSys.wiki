@@ -29,6 +29,7 @@ Si apre dal menu (**Analisi approfondita...**), con un **doppio clic sul widget*
 | **Avvio automatico** | programmi che partono con Windows (registro e cartella Esecuzione automatica), anche quelli disattivati | più di 15 attivi | |
 | **Aggiornamenti di Windows** | ultimo aggiornamento installato, riavvio in sospeso | ultimo aggiornamento più di 60 giorni fa, o riavvio in sospeso | |
 | **Antivirus** | antivirus registrati in Sicurezza di Windows, attivi e aggiornati | definizioni non aggiornate | nessun antivirus attivo |
+| **Porte aperte** | porte raggiungibili dalla rete, programmi che le aprono, firewall (vedi [[Porte aperte|Guida-utente#porte-aperte]]; doppio clic per l'elenco) | porte da guardare o firewall spento | porte sospette |
 | **Dispositivi e driver** | dispositivi con errori in Gestione dispositivi (esclusi quelli disattivati o scollegati) | almeno uno | |
 | **File temporanei** | cartella temporanea dell'utente e Cestino | più di 10 GB recuperabili | |
 | **Indice di affidabilità** | indice di stabilità di Windows (Monitoraggio affidabilità), da 1 a 10 | < 6 | < 3 |

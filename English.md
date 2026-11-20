@@ -18,7 +18,7 @@ And also:
 - **disk space**: folders and files sorted by size, browsable with a click
 - **disk cleanup**: temporary files, caches and Recycle Bin, safely and without administrator rights
 - minute-by-minute **history**, to understand *when* the PC was slow and *what caused it*
-- **in-depth analysis**: 17 checks on the health of the PC (disks, blue screens, hardware errors, crashing programs, battery, updates, antivirus, drivers...) with a score, advice and a report for support
+- **in-depth analysis**: 18 checks on the health of the PC (disks, blue screens, hardware errors, crashing programs, battery, updates, antivirus, drivers...) with a score, advice and a report for support
 - **AI assistant** (optional): explains the analysis, answers questions about the PC and can run extra checks by itself, also with a local model that sends no data outside the PC
 - update check from GitHub (optional)
 
@@ -29,7 +29,7 @@ Interface in **English and Italian**; more languages can be added with a text fi
 ## Pages
 - [[Installation]]: how to install, update and uninstall
 - [[User guide|User-guide]]: the widget, the icon, alerts and the menu
-- [[In-depth analysis|In-depth-analysis]]: the 17 checks, thresholds and score
+- [[In-depth analysis|In-depth-analysis]]: the 18 checks, thresholds and score
 - [[AI assistant|AI-assistant]]: services, privacy and the checks the assistant can run
 - [[FAQ]]: SmartScreen, missing temperature, disk data, resource usage...
 - [[Enterprise deployment|Enterprise-deployment]]: silent install, files, settings and network

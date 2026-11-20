@@ -101,6 +101,26 @@ Per i **file di sistema** (aggiornamenti di Windows, file di installazione...) i
 
 **Sicurezza:** CorbolSys cancella solo nella cartella temporanea dell'utente e in un elenco chiuso di cartelle di cache dentro `%LOCALAPPDATA%`, mai altrove, e non segue collegamenti (junction, link simbolici) che porterebbero fuori da queste cartelle.
 
+## Porte aperte
+*Dalla versione 1.3.0.* **Porte aperte...** nel menu (oppure un doppio clic sul controllo *Porte aperte* dell'[[analisi|Analisi-approfondita]]) mostra le porte su cui il PC accetta connessioni. Non è un antivirus: serve a capire **cosa il PC espone alla rete**, per esempio un Desktop remoto acceso senza saperlo o un database di prova aperto a tutta la rete.
+
+| Colonna | Cosa dice |
+|---|---|
+| **Porta** | protocollo (TCP o UDP) e numero |
+| **Programma** | il programma che la apre e, per i servizi di Windows, il nome del servizio |
+| **Raggiungibile** | *solo da questo PC* (innocuo), *dalla rete di* un certo indirizzo, *da tutte le reti* |
+| **Firewall** | se il firewall di Windows lascia entrare le connessioni dall'esterno (lettura delle regole, approssimata) |
+| **Valutazione** | *normale*, *da sapere*, *da guardare* o *sospetta*, con il motivo |
+
+Cosa fa scattare la valutazione:
+- **sospetta**: programma senza firma digitale, in una cartella dell'utente (Download, AppData, Temp...), che accetta connessioni dalla rete; porte tipiche di programmi di controllo nascosto (4444, 31337, 6667...);
+- **da guardare**: programmi di controllo remoto (AnyDesk, TeamViewer, RustDesk, agenti RMM...), Desktop remoto (3389), VNC, FTP e Telnet, server di sviluppo e database aperti a tutta la rete, programmi senza firma;
+- **da sapere**: condivisione di file e stampanti, server SSH, programmi che senza permessi di amministratore non si riescono a identificare.
+
+Se il firewall blocca la porta, la valutazione scende di un gradino. Selezionando una porta si vedono percorso, firma e motivo; **Apri cartella del programma** lo mostra in Esplora file, **Copia elenco** copia tutto. Di default si vedono solo le porte raggiungibili dalla rete; la casella in alto mostra anche quelle solo locali. Le porte UDP temporanee (dalla 49152) dei programmi che fanno da client non si contano.
+
+Tutto in sola lettura, senza permessi di amministratore e **senza traffico di rete**: la firma dei programmi si verifica senza controlli online. Guarda solo dal PC: non vede, per esempio, le porte che il router inoltra verso il PC.
+
 ## Il menu
 | Voce | Cosa fa |
 |---|---|
@@ -108,6 +128,7 @@ Per i **file di sistema** (aggiornamenti di Windows, file di installazione...) i
 | **Assistente AI...** | imposta l'[[assistente|Assistente-AI]] |
 | **Spazio su disco...** | apre lo [spazio su disco](#spazio-su-disco) |
 | **Pulizia disco...** | apre la [pulizia disco](#pulizia-disco) |
+| **Porte aperte...** | apre l'elenco delle [porte aperte](#porte-aperte) |
 | **Gestione attività** | apre la Gestione attività di Windows |
 | **Copia stato attuale** | copia negli appunti CPU, RAM, GPU, dischi, temperatura, batteria e tempo di accensione |
 | **Mostra widget** | mostra o nasconde il widget |

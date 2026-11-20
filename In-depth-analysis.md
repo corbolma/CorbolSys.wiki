@@ -29,6 +29,7 @@ Open it from the menu (**In-depth analysis...**), by **double-clicking the widge
 | **Startup programs** | programs that start with Windows (registry and Startup folder), including disabled ones | more than 15 enabled | |
 | **Windows Update** | last update installed, pending restart | last update more than 60 days ago, or restart pending | |
 | **Antivirus** | antivirus products registered in Windows Security, enabled and up to date | out-of-date definitions | no active antivirus |
+| **Open ports** | ports reachable from the network, the programs that open them, firewall (see [[Open ports|User-guide#open-ports]]; double-click for the list) | ports to check or firewall off | suspicious ports |
 | **Devices and drivers** | devices with errors in Device Manager (excluding disabled or disconnected ones) | at least one | |
 | **Temporary files** | the user's temporary folder and the Recycle Bin | more than 10 GB recoverable | |
 | **Reliability index** | Windows stability index (Reliability Monitor), from 1 to 10 | < 6 | < 3 |
