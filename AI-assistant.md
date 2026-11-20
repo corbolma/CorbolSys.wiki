@@ -14,6 +14,14 @@ The assistant is **optional** and **off by default**. Set it up from **AI assist
 
 The local assistant starts at the first request (the first time it can take up to a minute) and closes after 5 minutes without requests, freeing the memory. It uses the graphics card if there is one, otherwise the processor.
 
+## Several Claude Code accounts
+If you have two subscriptions on two different accounts, the **Account** row below the model chooses which login Claude Code runs with in CorbolSys (since version 1.4.0):
+- **Default**: the account you logged in with in Claude Code, the same as in the terminal;
+- **Add...**: type a name (e.g. `work`); CorbolSys creates the folder `%USERPROFILE%\.claude-work` and opens Claude Code in a window: log in with the other account and close the window. When you reopen the list the email appears;
+- **Log in again...**: reopens Claude Code on the chosen account to log in again or switch user (type `/login`). If the browser signs in with the wrong account, sign out of claude.ai or open the link in a private window.
+
+Each account is a Claude Code configuration folder (`CLAUDE_CONFIG_DIR` variable, set only for CorbolSys's `claude -p`): the folders are shared with the other Corbol apps and each app remembers its own choice. The email of the account in use is shown in the *Account* menu and in the line "Claude Code · email is writing..."; if you are not logged in it says "not logged in". The email is not sent to the assistant.
+
 ## In the analysis
 - **Explain with AI**: what the results mean and what to do, most important first.
 - **Ask**: type a question and press Enter (Shift+Enter for a new line). The conversation continues: you can ask for clarifications or go deeper. Examples:

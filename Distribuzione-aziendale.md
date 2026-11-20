@@ -56,6 +56,7 @@ Si possono preimpostare in `%APPDATA%\CorbolSys\settings.txt` (una riga `chiave=
 | `history` | cronologia su file | `1` |
 | `updates` | controllo automatico degli aggiornamenti | `0` |
 | `ai.enabled`, `ai.provider`, `ai.anon` | assistente AI: `0/1`; `local`, `claude`, `claudecode`, `openai`; anonimizzazione `0/1` | `0`, `local`, `1` |
+| `ai.claudecode.config` | account di Claude Code: cartella di configurazione (`CLAUDE_CONFIG_DIR`), vuoto = account predefinito | vuoto |
 | `ai.local.model`, `ai.local.variant` | `qwen3.5-2b`, `qwen3.5-4b`; `auto` (GPU con riserva sul processore), `cpu`, `vulkan` | secondo la RAM, `auto` |
 | `ai.openai.url`, `ai.openai.model` | servizio compatibile OpenAI | |
 

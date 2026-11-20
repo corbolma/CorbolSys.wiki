@@ -56,6 +56,7 @@ They can be preset in `%APPDATA%\CorbolSys\settings.txt` (one `key=value` line, 
 | `history` | history file | `1` |
 | `updates` | automatic update check | `0` |
 | `ai.enabled`, `ai.provider`, `ai.anon` | AI assistant: `0/1`; `local`, `claude`, `claudecode`, `openai`; anonymization `0/1` | `0`, `local`, `1` |
+| `ai.claudecode.config` | Claude Code account: configuration folder (`CLAUDE_CONFIG_DIR`), empty = default account | empty |
 | `ai.local.model`, `ai.local.variant` | `qwen3.5-2b`, `qwen3.5-4b`; `auto` (GPU with processor fallback), `cpu`, `vulkan` | depends on RAM, `auto` |
 | `ai.openai.url`, `ai.openai.model` | OpenAI-compatible service | |
 

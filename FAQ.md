@@ -50,5 +50,8 @@ AppSys was renamed CorbolSys in version 1.1.0. Updating AppSys installs CorbolSy
 ### The local assistant said something wrong
 The small models that run on the PC sometimes make mistakes or misread the data. Always check the details of the check in the analysis window. For more accurate answers, and for the extra checks, use Claude or an OpenAI-compatible service (see [[AI assistant|AI-assistant]]).
 
+### I have two Claude subscriptions on different accounts: can I choose which one to use?
+Yes: in **AI assistant...**, under Claude Code, the **Account** row chooses the login. *Add...* creates a second account and opens Claude Code to log in; *Log in again...* redoes the login of the chosen account. The email of the account in use is shown in the list. See [[AI assistant|AI-assistant#several-claude-code-accounts]].
+
 ### Where are the settings and the history?
 In `%APPDATA%\CorbolSys`: `settings.txt` and `history.csv`. See [[Enterprise deployment|Enterprise-deployment]].

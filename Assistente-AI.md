@@ -14,6 +14,14 @@ L'assistente è **facoltativo** e **spento di default**. Si imposta da **Assiste
 
 L'assistente locale si avvia alla prima richiesta (la prima volta può richiedere fino a un minuto) e si chiude dopo 5 minuti senza richieste, liberando la memoria. Usa la scheda video se c'è, altrimenti il processore.
 
+## Più account Claude Code
+Se hai due abbonamenti con due utenze diverse, la riga **Account** sotto il modello sceglie con quale login gira Claude Code in CorbolSys (dalla versione 1.4.0):
+- **Predefinito**: l'account con cui hai fatto il login in Claude Code, lo stesso del terminale;
+- **Aggiungi...**: scrivi un nome (es. `lavoro`); CorbolSys crea la cartella `%USERPROFILE%\.claude-lavoro` e apre Claude Code in una finestra: fai il login con l'altra utenza e chiudi la finestra. Riaprendo l'elenco compare l'email;
+- **Accedi di nuovo...**: riapre Claude Code sull'account scelto per rifare il login o cambiare utenza (scrivi `/login`). Se il browser entra con l'account sbagliato, esci da claude.ai o apri il link in una finestra in incognito.
+
+Ogni account è una cartella di configurazione di Claude Code (variabile `CLAUDE_CONFIG_DIR`, impostata solo per il `claude -p` di CorbolSys): le cartelle sono condivise con le altre app Corbol e ogni app ricorda la sua scelta. L'email dell'account in uso si vede nel menu *Account* e nella riga "Claude Code · email sta scrivendo..."; se il login non è fatto c'è scritto "login non fatto". L'email non viene mandata all'assistente.
+
 ## Nell'analisi
 - **Spiega con l'AI**: cosa significano i risultati e cosa fare, partendo dal più importante.
 - **Chiedi**: scrivi una domanda e premi Invio (Maiusc+Invio va a capo). La conversazione continua: puoi chiedere chiarimenti o approfondire. Esempi:
