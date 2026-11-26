@@ -3,6 +3,7 @@
 **Italiano**
 - [Installazione](Installazione)
 - [Guida utente](Guida-utente)
+- [App Corbol](App-Corbol)
 - [Analisi approfondita](Analisi-approfondita)
 - [Assistente AI](Assistente-AI)
 - [Domande frequenti](Domande-frequenti)
@@ -13,6 +14,7 @@
 **[English](English)**
 - [Installation](Installation)
 - [User guide](User-guide)
+- [Corbol apps](Corbol-apps)
 - [In-depth analysis](In-depth-analysis)
 - [AI assistant](AI-assistant)
 - [FAQ](FAQ)
