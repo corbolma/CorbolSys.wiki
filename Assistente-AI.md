@@ -54,3 +54,8 @@ Nessun comando di sistema e nessuna modifica: le richieste passano da WMI, regis
 - I dati partono **solo quando premi** *Spiega con l'AI* o *Chiedi*.
 - Con **Nascondi nome del PC, dominio, nome utente...** (attivo di default) questi dati diventano segnaposti (`[PC]`, `[USER]`...), anche dentro i percorsi come `C:\Users\[USER]`. La risposta torna in chiaro solo sul PC.
 - Il report contiene la configurazione del PC, l'esito dei controlli, nomi dei programmi e dei processi, la cronologia delle risorse. I controlli dell'assistente possono aggiungere nomi di cartelle, voci del registro eventi e programmi installati.
+
+## Memoria (tutte le app Corbol)
+*Dalla 1.10.1.* Nelle impostazioni dell'assistente la casella **Ricorda le risposte e riusale senza richiederle all'IA** accende o spegne la memoria. È una sola per tutte le app e tutti i servizi, ed è accesa all'inizio.
+
+Per ora la usa soltanto la scheda Lisp di **CorbolPrompt**, con `(know "domanda")`: CorbolSys non salva e non riusa risposte. Le risposte restano su questo PC, in file leggibili (`%LOCALAPPDATA%\Corbol\brain`); password e chiavi riconosciute non si salvano. Spegnerla non cancella niente. Vedi [la memoria](https://github.com/corbolma/CorbolPrompt/wiki/Lisp#la-memoria) nella wiki di CorbolPrompt.

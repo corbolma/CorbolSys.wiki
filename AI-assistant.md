@@ -54,3 +54,8 @@ No system commands and no changes: requests go through WMI, the registry, the fi
 - Data is sent **only when you press** *Explain with AI* or *Ask*.
 - With **Hide PC name, domain, user name...** (on by default) this data becomes placeholders (`[PC]`, `[USER]`...), also inside paths such as `C:\Users\[USER]`. The answer is turned back into plain text only on the PC.
 - The report contains the PC configuration, check results, names of programs and processes, and the resource history. The assistant's checks can add folder names, event log entries and installed programs.
+
+## Memory (all Corbol apps)
+*Since 1.10.1.* In the assistant settings the box **Remember the answers and reuse them without asking the AI again** turns the memory on or off. There is one switch for all the apps and services, and it is on at first.
+
+For now only **CorbolPrompt**'s Lisp tab uses it, with `(know "question")`: CorbolSys neither saves nor reuses answers. The answers stay on this PC, in readable files (`%LOCALAPPDATA%\Corbol\brain`); recognized passwords and keys are not saved. Turning it off deletes nothing. See [the memory](https://github.com/corbolma/CorbolPrompt/wiki/Lisp-guide#the-memory) in CorbolPrompt's wiki.
